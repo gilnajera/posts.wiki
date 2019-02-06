@@ -1,7 +1,6 @@
+![Logo](https://github.com/gilnajera/posts/raw/master/img/logo.png)
 
-<center> ![logo](img/logo.png)  </center>
-
-#Las contraseñas más comunes en países hispanohablantes
+# Las contraseñas más comunes en países hispanohablantes
 
 Año con año, la empresa SplashData [[1]](https://www.teamsid.com/100-worst-passwords/) publica una lista de las contraseñas más comunes encontradas en información filtrada a lo largo de dicho año. En mi experiencia en pruebas de penetración a redes y aplicaciones en países tanto de habla hispana como de habla inglesa, he podido verificar la efectividad de estas listas a la hora de intentar recuperar contraseñas cifradas o acceder a servicios protegidos, dicha efectividad se puede considerar aceptable en los países angloparlantes y deficiente, si no es que casi nula, en los países hispanohablantes. Lo que comprueba la idea intuitiva de que la cultura y el idioma materno deben jugar un rol mayor a la hora de elegir una palabra o frase fácil de recordar para proteger el acceso a nuestra información.
 
@@ -19,7 +18,7 @@ Luego de haber aislado los datos relevantes fue necesario depurarlos eliminando 
 
 En cuanto a la distribución de datos por país, se puede ver en la siguiente gráfica:
 
-<center> ![Países](img/paises.png)  </center>
+![Países](https://github.com/gilnajera/posts/raw/master/img/paises.png)
 
 Cabe destacar que el 96.99% de las entradas provienen de sólo 5 países, esto da pie para profundizar en cuestiones de acceso a internet y tecnologías de la información y otros temas, pero no es el objetivo del presente artículo. La aportación a la muestra en estos países es como sigue:
 
@@ -33,7 +32,7 @@ Para el procesamiento de la enorme cantidad de datos y la obtención de parámet
 
 De acuerdo con los criterios antes mencionados, las 50 contraseñas más comunes entre hispanohablantes son las siguientes:
 
-<center> ![Top50](img/top50.png) </center>
+![Top50](https://github.com/gilnajera/posts/blob/master/img/top50.png)
  
 Es de resaltar la gran popularidad que tienen los nombres propios y las secuencias o repeticiones de números. Es interesante que la palabra contraseña, que sería el equivalente de password, la cual aparece siempre en los primeros cinco lugares en las listas globales, no alcanzó sino la posición 90 en esta lista. Me pareció también curiosa la aparición de la palabra rental en el lugar 19, yendo más a detalle, esta palabra presenta la mayor incidencia en Argentina y Colombia. 
 
@@ -41,13 +40,13 @@ Otra contraseña a notar es la numero 49, linkedin, probablemente muchos de los 
 
 Ahora, ¿Cómo se compara este resultado con las contraseñas más comunes en el conjunto completo de más de 1,400 millones? Casal publica en su artículo original una lista de las 40 contraseñas más frecuentes en dicho conjunto, la siguiente tabla indica en qué posición de dicha lista se encuentran, si es que aparecen, las correspondientes a países hispanohablantes:
 
-<center> ![Comparación](img/comparado.png) </center>
+![Comparación](https://github.com/gilnajera/posts/blob/master/img/comparado.png)
  
 Como podría esperarse, los nombres propios españoles no aparecen entre las contraseñas más populares a nivel global. Del resto, la mayor parte están ahí, con mayor o menor variación en su popularidad.
 
 Yendo un poco más a detalle en cuanto a parámetros de seguridad de las contraseñas, comenzando con la longitud, la siguiente gráfica muestra los datos para contraseñas de 20 caracteres o menos:
 
-<center> ![Por longitud](img/longitud.png)  </center>
+![Por longitud](https://github.com/gilnajera/posts/blob/master/img/longitud.png)
 
 De la muestra analizada, el 98.87% de las contraseñas son de hasta 15 caracteres y el 62.55% es de 8 caracteres o menos. 
 
@@ -62,13 +61,13 @@ Otro dato relevante son los conjuntos de caracteres, esto es, la combinación de
 
 Es de destacar el limitado uso de los caracteres especiales o de diferentes conjuntos en general, con la gran mayoría de los usuarios (88.1%) recurriendo únicamente a letras minúsculas y números. Esto, aunado a que la mayoría de las contraseñas son relativamente cortas, nos habla de que aún si estas contraseñas se hubiesen almacenado de forma segura (utilizando un algoritmo criptográfico de hash), recuperar el texto plano sería una tarea trivial con una computadora moderna.
 
-#Conclusión
+## Conclusión
 
 Es claro que el idioma y trasfondo cultural juegan un papel central en la elección de una contraseña para proteger el acceso a la información, sería muy interesante ver las diferencias no solo entre inglés y español, sino incluir idiomas que usen incluso otros alfabetos, como el chino o japonés.
 
 Aunque los datos utilizados son probablemente de 2011 o 2012, por la filtración a LinkedIn ya mencionada y por el hecho de que el año usado como parte de una contraseña más común  en la muestra fue 2011, podemos suponer que la lista no ha cambiado grandemente (así como casi no ha cambiado la lista global [[5]](https://www.cnet.com/news/the-25-worst-passwords-of-2011/)); esto nos habla de que probablemente, aún en estos días dónde mes con mes escuchamos de ataques cibernérticos y filtraciones de información en los medios de comunicación, la elección de contraseñas de los hispanohablantes se sigue limitando a nombres propios en minúsculas y secuencias o repeticiones de números, lo que facilita enormemente la labor de los atacantes que buscan descifrarlas o adivinarlas. Ojalá contar con esta lista, más cercana a nosotros que una basada en palabras inglesas, ayude a ir creando conciencia. 
 
-#Referencias:
+## Referencias:
 
 \[1\] https://www.teamsid.com/100-worst-passwords/
 
